@@ -23,7 +23,7 @@ Pilnuje i dokładnie wie komu musi odesłać odpowiedź na dane żądanie.
   * `Connection.REQ_SYNC` - możliwość wysłania tylko jednego zapytania. Każde kolejne będzie czekało w kolejce do wysłania. Dopiero po uzyskaniu odpowiedzi na pierwsze.
   * `Connection.REP` - możliwość wysłania dowolnej liczby zapytać do z góry zdefiniowanego odbiorcy (odpowiedź jest opcjonalno, może być, ale nie musi)
   * `Connection.REP_SYNC` - możliwość odpowiedania tylko w przypadku otrzymania zapytania, nie może sam wysłać odpowiedzi, przetwarza tylko i wyłącznie jedno zapytania w danej chwili. Do momentu kiedy nie odeśle odpowiedzi nie dostanie nowego złoszenia.
-  * **more connection type time soon**
+  * **more connection socket soon**
 
 ### Heartbeat
 
